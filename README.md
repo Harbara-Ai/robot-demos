@@ -11,3 +11,7 @@ A policy trained with reinforcement learning turns a cube in a real dexterous ha
 Hardware platform: two arms, each with a dexterous hand.
 
 [![Bimanual arms with dexterous hands](bimanual-arms-hands.jpg)](bimanual-arms-hands.mp4)
+
+### Related code
+- [ManipISA](https://github.com/Harbara-Ai/ManipISA): an execution framework for LLM robot agents ([paper](https://arxiv.org/abs/2612.05002)).
+- [DexISA](https://github.com/Harbara-Ai/DexISA): an early version of ManipISA, for dexterous hands in simulation.
