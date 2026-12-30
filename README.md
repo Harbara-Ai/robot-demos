@@ -8,7 +8,7 @@ A policy trained with reinforcement learning turns a cube in a real dexterous ha
 [![In-hand cube rotation](in-hand-cube.gif)](in-hand-cube.mp4)
 
 ### Bimanual arms with dexterous hands
-Hardware platform: two arms, each with a dexterous hand.
+Hardware platform: OpenArm + Wuji Hand 2.
 
 [![Bimanual arms with dexterous hands](bimanual-arms-hands.gif)](bimanual-arms-hands.mp4)
 
