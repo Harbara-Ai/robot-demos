@@ -15,7 +15,7 @@ Hardware platform: two arms, each with a dexterous hand.
 <a id="colored-point-cloud-mapping"></a>
 
 ### Live colored point-cloud overlay
-Colored point clouds from a handheld sensor, overlaid live in RViz to show a room. Built on ROS 2, as part of [Vision-Tactile](https://github.com/yanglei18/VisionTactile-Dataset), a joint project. My part: capture, calibration, alignment and this visualization. The tactile glove is a collaborator's work and is not connected yet.
+Colored point clouds from a handheld sensor, overlaid live in RViz to show a room. Built on ROS 2, as part of [Vision-Tactile](https://github.com/yanglei18/VisionTactile-Dataset), a joint project. My part: capture, calibration, alignment and this visualization.
 
 [![Live colored point-cloud overlay](rgb-point-cloud-mapping.gif)](rgb-point-cloud-mapping.mp4)
 
